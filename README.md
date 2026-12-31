@@ -28,9 +28,9 @@ python3 build.py --target utils  # support utilities only
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
 
-## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+## Known Original Bugs & DOS/NT Notes
 
-> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+> Preserved verbatim to maintain byte-exactness (`cmp -s` exit 0) against the original binary.
 
 - **Preserved original bugs / `(sic)` quirks:**
   - `POWER.C`: /* Every step squares the last result, so that only the powers 1, 2 and (sic) not 3 are right. Electronic Fairways only asks for squares. */
